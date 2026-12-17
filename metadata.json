@@ -1,0 +1,6 @@
+{
+  "name": "MKN WEDSHARE",
+  "description": "Premium 3D AI Wedding Photography & Guest Photo Sharing SaaS Platform with real biometric face matching, secure QR codes, and Supabase backend.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
